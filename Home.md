@@ -21,6 +21,7 @@ Deciding what we will do and how it should look:
 or something more serious (I am for the kid version)
 * add social buttons
 * logo
+* favicon
 * gif? (ima jpg slika koje reaguju kao gif)
 * examples of some sites: http://simonfosterdesign.com/home/ - fini prijelazi
 			- https://mylapka.com/ - kako kvalitetna slika utice
